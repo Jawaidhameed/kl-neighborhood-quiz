@@ -2,6 +2,9 @@
 
 **[Take the free Kuala Lumpur neighborhood quiz](https://jawaidhameed.github.io/kl-neighborhood-quiz/)**
 
+[Read KLCC vs Bukit Bintang: Where Should You Stay?](https://jawaidhameed.github.io/kl-neighborhood-quiz/klcc-vs-bukit-bintang.html)
+
+
 Answer three quick questions about what you want to see, where you like to eat, and how you’re getting from the airport. The quiz recommends one of three areas for a car-free stay:
 
 - **KLCC** for the Petronas Twin Towers and KLCC Park.
