@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where Should I Stay in Kuala Lumpur? Free Neighborhood Quiz</title>
+<meta name="description" content="Take a free three-question quiz to find your Kuala Lumpur base without a car. Compare KLCC, Bukit Bintang and KL Sentral.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Where Should I Stay in Kuala Lumpur?">
+<meta property="og:description" content="Three questions to find a Kuala Lumpur neighborhood that suits your trip.">
+<meta property="og:image" content="https://travelworldguides.com/kuala-lumpur-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:light;--ink:#183331;--teal:#08645c;--paper:#f4f9f6;--line:#c9dfd8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+a{color:var(--teal);text-underline-offset:.18em}a:focus-visible,button:focus-visible,label:focus-within{outline:3px solid #ae620e;outline-offset:3px}
+main,footer{width:min(100% - 2rem,52rem);margin:auto}header{padding:1.5rem 0 .8rem}header a{font-weight:750}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:1.5rem;padding:1rem 0 1.7rem}
+h1,h2{font-family:Georgia,serif;line-height:1.1;margin:.25em 0 .4em}h1{font-size:clamp(2.45rem,6vw,4rem)}
+.hero p{margin:0}.hero img{display:block;width:100%;height:auto;border-radius:1rem}
+form,.result{background:white;border:1px solid var(--line);border-radius:1.2rem;padding:clamp(1rem,4vw,2rem);margin-bottom:1rem}
+fieldset{border:0;padding:0;margin:0 0 1.35rem;min-width:0}legend{font-weight:750;margin-bottom:.55rem}
+.options{display:grid;grid-template-columns:repeat(3,1fr);gap:.55rem}
+label{display:flex;align-items:center;gap:.5rem;padding:.65rem;border:1px solid var(--line);border-radius:.55rem;cursor:pointer}
+label:has(input:checked){background:#e5f3ed;border-color:var(--teal)}input{accent-color:var(--teal);flex-shrink:0;margin:0}
+button,.button{display:inline-block;border:1px solid var(--teal);border-radius:.55rem;padding:.7rem 1rem;background:var(--teal);color:white;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
+button[type=reset]{background:white;color:var(--teal)}.actions{display:flex;flex-wrap:wrap;gap:.6rem}.result{border-left:.35rem solid var(--teal)}
+footer{padding:.3rem 0 1.7rem}details{margin:.8rem 0}
+@media(max-width:620px){.hero,.options{grid-template-columns:1fr}.hero img{max-height:13rem;object-fit:cover}}
+</style>
+</head>
+<body>
+<main>
+<header><a href="https://travelworldguides.com/?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=kl_neighborhood_quiz">Travel World Guides</a></header>
+<section class="hero">
+<div><h1>Where should you stay in Kuala Lumpur?</h1><p>Find the best base for your trip without a car. Three questions, three neighborhoods.</p></div>
+<img src="https://travelworldguides.com/kuala-lumpur-share.jpg" width="1200" height="630" alt="Watercolor of the Petronas Twin Towers in Kuala Lumpur">
+</section>
+<form id="quiz">
+<fieldset><legend>What matters most about your hotel location?</legend><div class="options">
+<label><input type="radio" name="priority" value="klcc" required> Towers and KLCC Park</label>
+<label><input type="radio" name="priority" value="bukit"> Food and shopping</label>
+<label><input type="radio" name="priority" value="sentral"> A simple airport transfer</label>
+</div></fieldset>
+<fieldset><legend>How does your airport journey fit into the trip?</legend><div class="options">
+<label><input type="radio" name="arrival" value="sentral" required> Early flight or short stop</label>
+<label><input type="radio" name="arrival" value="neutral"> Plenty of transfer time</label>
+<label><input type="radio" name="arrival" value="neutral"> I’m arriving by land</label>
+</div></fieldset>
+<fieldset><legend>What would you like to do close to your hotel?</legend><div class="options">
+<label><input type="radio" name="evening" value="klcc" required> Walk by the towers and park</label>
+<label><input type="radio" name="evening" value="bukit"> Go out for dinner near Jalan Alor</label>
+<label><input type="radio" name="evening" value="sentral"> Get to the train easily</label>
+</div></fieldset>
+<div class="actions"><button type="submit">Find my neighborhood</button><button type="reset">Start over</button></div>
+</form>
+<noscript><p>Enable JavaScript for your quiz result. You can also compare the neighborhoods in the guide below.</p></noscript>
+<section class="result" id="result" hidden aria-labelledby="result-title">
+<h2 id="result-title" tabindex="-1"></h2><p id="result-reason"></p><p id="result-tip"></p>
+<div class="actions"><a class="button" href="https://travelworldguides.com/where-to-stay-kuala-lumpur-without-a-car/?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=kl_neighborhood_quiz">Read the car-free Kuala Lumpur guide</a>
+<a class="button" href="https://travelworldguides.com/downloads/kuala-lumpur-3-day-guide.pdf">Download the free 3-day PDF</a></div>
+</section>
+<details><summary>Compare all three neighborhoods</summary><ul>
+<li><strong>KLCC</strong> puts the Petronas Twin Towers and KLCC Park close by. Look near KLCC LRT.</li>
+<li><strong>Bukit Bintang</strong> is handy for dinner around Jalan Alor and shopping near Pavilion. Look near Bukit Bintang MRT.</li>
+<li><strong>KL Sentral</strong> is handy for the airport train. Check your hotel’s walking route and your first or last train.</li>
+</ul></details>
+</main>
+<footer><a href="https://travelworldguides.com/guides/kuala-lumpur/?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=kl_neighborhood_quiz">Explore the Kuala Lumpur city guide</a></footer>
+<script>
+const neighborhoods = {
+  klcc: {
+    name: 'KLCC',
+    reason: 'Stay here for easy walks to the Petronas Twin Towers and KLCC Park.',
+    tip: 'Look for a hotel near KLCC LRT and check the walking route from the station exit to the lobby.'
+  },
+  bukit: {
+    name: 'Bukit Bintang',
+    reason: 'Stay here for evening meals around Jalan Alor and shopping near Pavilion.',
+    tip: 'Look near Bukit Bintang MRT. If you sleep lightly, ask for a room away from the busiest streets.'
+  },
+  sentral: {
+    name: 'KL Sentral',
+    reason: 'Stay here for easy access to the airport express and a shorter walk with luggage.',
+    tip: 'Check your first or last airport train and map the walk from the KL Sentral platforms to your hotel.'
+  }
+};
+function chooseNeighborhood(priority, arrival, evening) {
+  const scores = {klcc: 0, bukit: 0, sentral: 0};
+  scores[priority] += 3;
+  scores[evening] += 2;
+  if (arrival === 'sentral') scores.sentral += 3;
+  const best = Math.max(...Object.values(scores));
+  return scores[priority] === best ? priority : Object.keys(scores).find(key => scores[key] === best);
+}
+const quiz = document.querySelector('#quiz');
+const result = document.querySelector('#result');
+const title = document.querySelector('#result-title');
+quiz.addEventListener('submit', event => {
+  event.preventDefault();
+  const answers = new FormData(quiz);
+  const choice = neighborhoods[chooseNeighborhood(answers.get('priority'), answers.get('arrival'), answers.get('evening'))];
+  title.textContent = 'Your best fit is ' + choice.name;
+  document.querySelector('#result-reason').textContent = choice.reason;
+  document.querySelector('#result-tip').textContent = choice.tip;
+  result.hidden = false;
+  title.focus();
+});
+quiz.addEventListener('reset', () => {
+  result.hidden = true;
+  quiz.querySelector('input').focus();
+});
+</script>
+</body>
+</html>
